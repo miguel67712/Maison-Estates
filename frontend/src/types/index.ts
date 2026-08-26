@@ -11,6 +11,7 @@ export interface User {
   id: string; full_name: string; email: string
   phone?: string; avatar_url?: string; bio?: string
   role: Role; created_at: string
+  is_active: boolean
 }
 
 export interface PropertyImage { id: string; image_url: string; display_order: number }
