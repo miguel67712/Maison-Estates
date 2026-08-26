@@ -1,6 +1,8 @@
+@'
 {
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://<your-maison-backend>.onrender.com/api/:path*" },
-    { "source": "/uploads/:path*", "destination": "https://<your-maison-backend>.onrender.com/uploads/:path*" }
+    { "source": "/api/:path*", "destination": "https://maison-estates.onrender.com/api/:path*" },
+    { "source": "/uploads/:path*", "destination": "https://maison-estates.onrender.com/uploads/:path*" }
   ]
 }
+'@ | Out-File -FilePath vercel.json -Encoding utf8
